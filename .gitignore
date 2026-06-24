@@ -2,3 +2,7 @@
 *.o
 *.out
 a.out
+src/ebola_sweep_ablation
+
+# Dev log (personal, not for git)
+DEVLOG.md
